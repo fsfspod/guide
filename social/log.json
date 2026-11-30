@@ -222,6 +222,25 @@
         "facebook"
       ],
       "metricoolUuid": "8318595945802516331"
+    },
+    {
+      "type": "news",
+      "id": "dia-six-uap-reports-letter-2026-11-30",
+      "tier": 1,
+      "story": "Bipartisan letters (dated Nov 20, 2026) from Reps. Burlison, Luna, Burchett, Crane and Subramanyam ask DIA to release six withheld UAP intelligence reports (two tied to alleged 2023 Colorado black triangle, four to Knapp 'Moscow files'); reply requested by Dec 4.",
+      "sources": [
+        "https://www.liberationtimes.com/home/lawmakers-ask-why-six-official-ufo-reports-are-missing-from-pentagon-and-intelligence-community-releases",
+        "https://wisevoter.com/world/us/2026/11/28/lawmakers-demand-release-withheld-ufo-files",
+        "https://political.org/2026/11/28/bipartisan-lawmakers-press-pentagons-defense-intelligence-agency-to-declassify-six-ufo-files-including-reports-of-flying-triangles/"
+      ],
+      "publishAt": "2026-11-30T12:00:00-07:00",
+      "format": "reel",
+      "video": "social/posts/reel-news-dia-six-uap-reports-letter-2026-11-30.mp4",
+      "networks": [
+        "instagram",
+        "facebook"
+      ],
+      "metricoolUuid": "4747945596145387348"
     }
   ]
 }
