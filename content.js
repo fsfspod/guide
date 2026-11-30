@@ -2200,6 +2200,7 @@ window.FIELD_GUIDE = {
       art: "images/episodes/episode-07.jpg",
       number: 7, title: "Fax or Fiction?", tags: [],
       releaseAt: "2026-11-30T08:00:00Z",
+      audio: "https://anchor.fm/s/118c07c40/podcast/play/128591289/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-2%2F435632685-44100-2-3083b6ae679f.m4a", length: "21:01",
       summary: "Airmen chase lights into an English forest, secret 'Majestic 12' papers surface, and Communion puts the gray alien on the bestseller lists.",
             cases: ["rendlesham", "mj-12", "gulf-breeze", "bob-lazar", "roswell"],
       links: [
