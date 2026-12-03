@@ -1,246 +1,265 @@
 {
-  "note": "Instagram drafts created for @friendlyskepticpodcast via Metricool. Used to avoid repeating episodes, cases or news stories.",
-  "posts": [
-    {
-      "type": "case",
-      "id": "foo-fighters",
-      "publishAt": "2026-10-23T18:00:00-06:00",
-      "image": "social/posts/case-foo-fighters.jpg",
-      "metricoolUuid": "3621248865534822958"
-    },
-    {
-      "type": "episode",
-      "id": "2",
-      "publishAt": "2026-10-26T09:00:00-06:00",
-      "image": "social/posts/episode-02.jpg",
-      "metricoolUuid": "4808458927607729877"
-    },
-    {
-      "type": "welcome",
-      "id": "welcome",
-      "publishAt": "2026-10-21T19:15:00-06:00",
-      "image": "social/posts/welcome.jpg",
-      "networks": [
-        "instagram",
-        "facebook"
-      ],
-      "metricoolUuid": "9121823784808039440"
-    },
-    {
-      "type": "case",
-      "id": "roswell",
-      "publishAt": "2026-10-29T18:00:00-06:00",
-      "image": "social/posts/case-roswell.jpg",
-      "metricoolUuid": "3402253180695889230",
-      "format": "reel",
-      "video": "social/posts/reel-case-roswell.mp4",
-      "networks": [
-        "instagram",
-        "facebook"
-      ]
-    },
-    {
-      "type": "news",
-      "id": "pursue-release-07-2026-10-24",
-      "story": "Pentagon/Department of War posts PURSUE release 07 (Oct 23, 2026): federal agents' black triangle report, Skinwalker Ranch 2010 report, historical files.",
-      "sources": [
-        "https://www.war.gov/UFO/",
-        "https://www.axios.com/2026/10/23/new-ufo-documents-flying-triangle",
-        "https://www.washingtontimes.com/news/2026/oct/23/pentagon-releases-latest-batch-ufo-files/",
-        "https://www.newsnationnow.com/space/ufo/latest-ufo-files-oct-23/",
-        "https://www.aa.com.tr/en/americas/pentagon-releases-7th-batch-of-ufo-files/4098640"
-      ],
-      "publishAt": "2026-10-24T12:00:00-06:00",
-      "image": "social/posts/news-pursue-release-07-2026-10-24.jpg",
-      "metricoolUuid": "-491486781743741781"
-    },
-    {
-      "type": "episode",
-      "id": "2",
-      "publishAt": "2026-10-27T15:10:00-06:00",
-      "format": "reel",
-      "video": "social/posts/reel-episode-02.mp4",
-      "networks": [
-        "instagram",
-        "facebook"
-      ],
-      "note": "Episode 2 'out now' Reel, published directly (not a draft) at Brendan's request",
-      "metricoolUuid": "-7803422343684995621"
-    },
-    {
-      "type": "episode",
-      "id": "3",
-      "publishAt": "2026-11-02T09:00:00-07:00",
-      "format": "reel",
-      "video": "social/posts/reel-episode-03.mp4",
-      "networks": [
-        "instagram",
-        "facebook"
-      ],
-      "metricoolUuid": "-2079162408195243895"
-    },
-    {
-      "type": "case",
-      "id": "washington-1952",
-      "publishAt": "2026-11-05T18:00:00-07:00",
-      "format": "reel",
-      "video": "social/posts/reel-case-washington-1952.mp4",
-      "networks": [
-        "instagram",
-        "facebook"
-      ],
-      "metricoolUuid": "3500379818632301130"
-    },
-    {
-      "type": "episode",
-      "id": "4",
-      "publishAt": "2026-11-09T09:00:00-07:00",
-      "format": "reel",
-      "video": "social/posts/reel-episode-04.mp4",
-      "networks": [
-        "instagram",
-        "facebook"
-      ],
-      "metricoolUuid": "3847614879608163093"
-    },
-    {
-      "type": "case",
-      "id": "kelly-hopkinsville",
-      "publishAt": "2026-11-12T18:00:00-07:00",
-      "format": "reel",
-      "video": "social/posts/reel-case-kelly-hopkinsville.mp4",
-      "networks": [
-        "instagram",
-        "facebook"
-      ],
-      "metricoolUuid": "4986369675741971806"
-    },
-    {
-      "type": "news",
-      "id": "trump-60-minutes-ufo-2026-11-09",
-      "story": "Trump on CBS 60 Minutes (Nov 8, 2026) recounts Air Force pilots describing a round object passing an F-22 at three times its speed; says he's not aware of a secret UFO program.",
-      "sources": [
-        "https://www.cbsnews.com/news/read-the-full-transcript-of-ross-douthats-interview-with-president-trump/",
-        "https://www.yahoo.com/news/science/articles/trump-says-air-force-pilots-155734984.html"
-      ],
-      "publishAt": "2026-11-09T17:00:00-07:00",
-      "format": "reel",
-      "video": "social/posts/reel-news-trump-60-minutes-ufo-2026-11-09.mp4",
-      "networks": [
-        "instagram",
-        "facebook"
-      ],
-      "metricoolUuid": "-5332390125728347225"
-    },
-    {
-      "type": "episode",
-      "id": "5",
-      "publishAt": "2026-11-16T09:00:00-07:00",
-      "format": "reel",
-      "video": "social/posts/reel-episode-05.mp4",
-      "networks": [
-        "instagram",
-        "facebook"
-      ],
-      "metricoolUuid": "-1132267821908276575"
-    },
-    {
-      "type": "case",
-      "id": "betty-barney-hill",
-      "publishAt": "2026-11-19T18:00:00-07:00",
-      "format": "reel",
-      "video": "social/posts/reel-case-betty-barney-hill.mp4",
-      "networks": [
-        "instagram",
-        "facebook"
-      ],
-      "metricoolUuid": "5447619662797753912"
-    },
-    {
-      "type": "episode",
-      "id": "6",
-      "publishAt": "2026-11-23T09:00:00-07:00",
-      "format": "reel",
-      "video": "social/posts/reel-episode-06.mp4",
-      "networks": [
-        "instagram",
-        "facebook"
-      ],
-      "metricoolUuid": "145877025727728792"
-    },
-    {
-      "type": "case",
-      "id": "travis-walton",
-      "publishAt": "2026-11-26T18:00:00-07:00",
-      "format": "reel",
-      "video": "social/posts/reel-case-travis-walton.mp4",
-      "networks": [
-        "instagram",
-        "facebook"
-      ],
-      "metricoolUuid": "-5634951224354978245"
-    },
-    {
-      "type": "news",
-      "id": "pursue-release-08-2026-11-21",
-      "tier": 1,
-      "story": "Pentagon/Department of War posts PURSUE release 08 (Nov 20, 2026): 43 files incl. 1952 CIA saucer briefing, 2009 BAASS 'exotic material' vault plan, three unresolved CENTCOM UAP videos.",
-      "sources": [
-        "https://www.war.gov/UFO/",
-        "https://www.cbsnews.com/news/ufo-files-pentagon-contractor/",
-        "https://www.livenowfox.com/news/pentagon-releases-eighth-batch-declassified-ufo-files"
-      ],
-      "publishAt": "2026-11-21T09:28:00-07:00",
-      "format": "reel",
-      "video": "social/posts/reel-news-pursue-release-08-2026-11-21.mp4",
-      "networks": [
-        "instagram",
-        "facebook"
-      ],
-      "metricoolUuid": "1811582889268954259"
-    },
-    {
-      "type": "episode",
-      "id": "7",
-      "publishAt": "2026-11-30T09:00:00-07:00",
-      "format": "reel",
-      "video": "social/posts/reel-episode-07.mp4",
-      "networks": [
-        "instagram",
-        "facebook"
-      ],
-      "metricoolUuid": "7078620320176425254"
-    },
-    {
-      "type": "case",
-      "id": "rendlesham",
-      "publishAt": "2026-12-03T18:00:00-07:00",
-      "format": "reel",
-      "video": "social/posts/reel-case-rendlesham.mp4",
-      "networks": [
-        "instagram",
-        "facebook"
-      ],
-      "metricoolUuid": "8318595945802516331"
-    },
-    {
-      "type": "news",
-      "id": "dia-six-uap-reports-letter-2026-11-30",
-      "tier": 1,
-      "story": "Bipartisan letters (dated Nov 20, 2026) from Reps. Burlison, Luna, Burchett, Crane and Subramanyam ask DIA to release six withheld UAP intelligence reports (two tied to alleged 2023 Colorado black triangle, four to Knapp 'Moscow files'); reply requested by Dec 4.",
-      "sources": [
-        "https://www.liberationtimes.com/home/lawmakers-ask-why-six-official-ufo-reports-are-missing-from-pentagon-and-intelligence-community-releases",
-        "https://wisevoter.com/world/us/2026/11/28/lawmakers-demand-release-withheld-ufo-files",
-        "https://political.org/2026/11/28/bipartisan-lawmakers-press-pentagons-defense-intelligence-agency-to-declassify-six-ufo-files-including-reports-of-flying-triangles/"
-      ],
-      "publishAt": "2026-11-30T12:00:00-07:00",
-      "format": "reel",
-      "video": "social/posts/reel-news-dia-six-uap-reports-letter-2026-11-30.mp4",
-      "networks": [
-        "instagram",
-        "facebook"
-      ],
-      "metricoolUuid": "4747945596145387348"
-    }
-  ]
+ "note": "Instagram drafts created for @friendlyskepticpodcast via Metricool. Used to avoid repeating episodes, cases or news stories.",
+ "posts": [
+  {
+   "type": "case",
+   "id": "foo-fighters",
+   "publishAt": "2026-10-23T18:00:00-06:00",
+   "image": "social/posts/case-foo-fighters.jpg",
+   "metricoolUuid": "3621248865534822958"
+  },
+  {
+   "type": "episode",
+   "id": "2",
+   "publishAt": "2026-10-26T09:00:00-06:00",
+   "image": "social/posts/episode-02.jpg",
+   "metricoolUuid": "4808458927607729877"
+  },
+  {
+   "type": "welcome",
+   "id": "welcome",
+   "publishAt": "2026-10-21T19:15:00-06:00",
+   "image": "social/posts/welcome.jpg",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "metricoolUuid": "9121823784808039440"
+  },
+  {
+   "type": "case",
+   "id": "roswell",
+   "publishAt": "2026-10-29T18:00:00-06:00",
+   "image": "social/posts/case-roswell.jpg",
+   "metricoolUuid": "3402253180695889230",
+   "format": "reel",
+   "video": "social/posts/reel-case-roswell.mp4",
+   "networks": [
+    "instagram",
+    "facebook"
+   ]
+  },
+  {
+   "type": "news",
+   "id": "pursue-release-07-2026-10-24",
+   "story": "Pentagon/Department of War posts PURSUE release 07 (Oct 23, 2026): federal agents' black triangle report, Skinwalker Ranch 2010 report, historical files.",
+   "sources": [
+    "https://www.war.gov/UFO/",
+    "https://www.axios.com/2026/10/23/new-ufo-documents-flying-triangle",
+    "https://www.washingtontimes.com/news/2026/oct/23/pentagon-releases-latest-batch-ufo-files/",
+    "https://www.newsnationnow.com/space/ufo/latest-ufo-files-oct-23/",
+    "https://www.aa.com.tr/en/americas/pentagon-releases-7th-batch-of-ufo-files/4098640"
+   ],
+   "publishAt": "2026-10-24T12:00:00-06:00",
+   "image": "social/posts/news-pursue-release-07-2026-10-24.jpg",
+   "metricoolUuid": "-491486781743741781"
+  },
+  {
+   "type": "episode",
+   "id": "2",
+   "publishAt": "2026-10-27T15:10:00-06:00",
+   "format": "reel",
+   "video": "social/posts/reel-episode-02.mp4",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "note": "Episode 2 'out now' Reel, published directly (not a draft) at Brendan's request",
+   "metricoolUuid": "-7803422343684995621"
+  },
+  {
+   "type": "episode",
+   "id": "3",
+   "publishAt": "2026-11-02T09:00:00-07:00",
+   "format": "reel",
+   "video": "social/posts/reel-episode-03.mp4",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "metricoolUuid": "-2079162408195243895"
+  },
+  {
+   "type": "case",
+   "id": "washington-1952",
+   "publishAt": "2026-11-05T18:00:00-07:00",
+   "format": "reel",
+   "video": "social/posts/reel-case-washington-1952.mp4",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "metricoolUuid": "3500379818632301130"
+  },
+  {
+   "type": "episode",
+   "id": "4",
+   "publishAt": "2026-11-09T09:00:00-07:00",
+   "format": "reel",
+   "video": "social/posts/reel-episode-04.mp4",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "metricoolUuid": "3847614879608163093"
+  },
+  {
+   "type": "case",
+   "id": "kelly-hopkinsville",
+   "publishAt": "2026-11-12T18:00:00-07:00",
+   "format": "reel",
+   "video": "social/posts/reel-case-kelly-hopkinsville.mp4",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "metricoolUuid": "4986369675741971806"
+  },
+  {
+   "type": "news",
+   "id": "trump-60-minutes-ufo-2026-11-09",
+   "story": "Trump on CBS 60 Minutes (Nov 8, 2026) recounts Air Force pilots describing a round object passing an F-22 at three times its speed; says he's not aware of a secret UFO program.",
+   "sources": [
+    "https://www.cbsnews.com/news/read-the-full-transcript-of-ross-douthats-interview-with-president-trump/",
+    "https://www.yahoo.com/news/science/articles/trump-says-air-force-pilots-155734984.html"
+   ],
+   "publishAt": "2026-11-09T17:00:00-07:00",
+   "format": "reel",
+   "video": "social/posts/reel-news-trump-60-minutes-ufo-2026-11-09.mp4",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "metricoolUuid": "-5332390125728347225"
+  },
+  {
+   "type": "episode",
+   "id": "5",
+   "publishAt": "2026-11-16T09:00:00-07:00",
+   "format": "reel",
+   "video": "social/posts/reel-episode-05.mp4",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "metricoolUuid": "-1132267821908276575"
+  },
+  {
+   "type": "case",
+   "id": "betty-barney-hill",
+   "publishAt": "2026-11-19T18:00:00-07:00",
+   "format": "reel",
+   "video": "social/posts/reel-case-betty-barney-hill.mp4",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "metricoolUuid": "5447619662797753912"
+  },
+  {
+   "type": "episode",
+   "id": "6",
+   "publishAt": "2026-11-23T09:00:00-07:00",
+   "format": "reel",
+   "video": "social/posts/reel-episode-06.mp4",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "metricoolUuid": "145877025727728792"
+  },
+  {
+   "type": "case",
+   "id": "travis-walton",
+   "publishAt": "2026-11-26T18:00:00-07:00",
+   "format": "reel",
+   "video": "social/posts/reel-case-travis-walton.mp4",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "metricoolUuid": "-5634951224354978245"
+  },
+  {
+   "type": "news",
+   "id": "pursue-release-08-2026-11-21",
+   "tier": 1,
+   "story": "Pentagon/Department of War posts PURSUE release 08 (Nov 20, 2026): 43 files incl. 1952 CIA saucer briefing, 2009 BAASS 'exotic material' vault plan, three unresolved CENTCOM UAP videos.",
+   "sources": [
+    "https://www.war.gov/UFO/",
+    "https://www.cbsnews.com/news/ufo-files-pentagon-contractor/",
+    "https://www.livenowfox.com/news/pentagon-releases-eighth-batch-declassified-ufo-files"
+   ],
+   "publishAt": "2026-11-21T09:28:00-07:00",
+   "format": "reel",
+   "video": "social/posts/reel-news-pursue-release-08-2026-11-21.mp4",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "metricoolUuid": "1811582889268954259"
+  },
+  {
+   "type": "episode",
+   "id": "7",
+   "publishAt": "2026-11-30T09:00:00-07:00",
+   "format": "reel",
+   "video": "social/posts/reel-episode-07.mp4",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "metricoolUuid": "7078620320176425254"
+  },
+  {
+   "type": "case",
+   "id": "rendlesham",
+   "publishAt": "2026-12-03T18:00:00-07:00",
+   "format": "reel",
+   "video": "social/posts/reel-case-rendlesham.mp4",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "metricoolUuid": "8318595945802516331"
+  },
+  {
+   "type": "news",
+   "id": "dia-six-uap-reports-letter-2026-11-30",
+   "tier": 1,
+   "story": "Bipartisan letters (dated Nov 20, 2026) from Reps. Burlison, Luna, Burchett, Crane and Subramanyam ask DIA to release six withheld UAP intelligence reports (two tied to alleged 2023 Colorado black triangle, four to Knapp 'Moscow files'); reply requested by Dec 4.",
+   "sources": [
+    "https://www.liberationtimes.com/home/lawmakers-ask-why-six-official-ufo-reports-are-missing-from-pentagon-and-intelligence-community-releases",
+    "https://wisevoter.com/world/us/2026/11/28/lawmakers-demand-release-withheld-ufo-files",
+    "https://political.org/2026/11/28/bipartisan-lawmakers-press-pentagons-defense-intelligence-agency-to-declassify-six-ufo-files-including-reports-of-flying-triangles/"
+   ],
+   "publishAt": "2026-11-30T12:00:00-07:00",
+   "format": "reel",
+   "video": "social/posts/reel-news-dia-six-uap-reports-letter-2026-11-30.mp4",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "metricoolUuid": "4747945596145387348"
+  },
+  {
+   "type": "news",
+   "id": "burlison-preservation-requests-2026-12-02",
+   "tier": 1,
+   "story": "Rep. Eric Burlison announces 13 congressional records preservation requests (Dec 2, 2026) and releases a five-page document on two reported materials (egg-shaped 'biological' objects and an experimental compound); claims unverified.",
+   "sources": [
+    "https://www.newsnationnow.com/space/ufo/uap-materials-investigation-eric-burlison/",
+    "https://www.newstalkkzrg.com/2026/12/02/burlison-mysterious-biological-material-reportedly-defies-conventional-dna-structure/",
+    "https://x.com/RepEricBurlison/status/2128263101544038483"
+   ],
+   "publishAt": "2026-12-03T12:00:00-07:00",
+   "format": "reel",
+   "video": "social/posts/reel-news-burlison-preservation-requests-2026-12-02.mp4",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "metricoolUuid": "6026594791412025204"
+  }
+ ]
 }
