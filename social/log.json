@@ -260,6 +260,30 @@
     "facebook"
    ],
    "metricoolUuid": "6026594791412025204"
+  },
+  {
+   "type": "episode",
+   "id": "8",
+   "publishAt": "2026-12-07T09:00:00-07:00",
+   "format": "reel",
+   "video": "social/posts/reel-episode-08.mp4",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "metricoolUuid": "-276623831475074472"
+  },
+  {
+   "type": "case",
+   "id": "phoenix-lights",
+   "publishAt": "2026-12-10T18:00:00-07:00",
+   "format": "reel",
+   "video": "social/posts/reel-case-phoenix-lights.mp4",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "metricoolUuid": "4301310081596540152"
   }
  ]
 }
