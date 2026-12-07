@@ -2212,6 +2212,7 @@ window.FIELD_GUIDE = {
       art: "images/episodes/episode-08.jpg",
       number: 8, title: "The Truth Is Out There", tags: [],
       releaseAt: "2026-12-07T08:00:00Z",
+      audio: "https://anchor.fm/s/118c07c40/podcast/play/130814986/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F438596476-44100-2-f5ad42c58b77a.m4a", length: "14:21",
       summary: "The X-Files hits prime time, Fox airs an 'alien autopsy,' and thousands of people watch lights over Phoenix.",
             cases: ["phoenix-lights", "alien-autopsy", "roswell-reports", "cia-haines", "disclosure-project"],
       links: [
