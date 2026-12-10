@@ -284,6 +284,26 @@
     "facebook"
    ],
    "metricoolUuid": "4301310081596540152"
+  },
+  {
+   "type": "news",
+   "id": "uap-disclosure-act-ndaa-2026-12-10",
+   "tier": 1,
+   "story": "Negotiated FY2027 defense bill text (H.R. 11244, released Dec 8, 2026) omits the UAP Disclosure Act, incl. the UAP records review board, which the House had adopted in July.",
+   "sources": [
+    "https://rules.house.gov/bill-text/text-hr-11244",
+    "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/pdf/BILLS-119hr11244ih.pdf",
+    "https://www.liberationtimes.com/home/ufo-disclosure-act-suffers-fourth-consecutive-setback",
+    "https://burlison.house.gov/media/press-releases/house-adopts-burlison-amendment-establishing-uap-disclosure-framework"
+   ],
+   "publishAt": "2026-12-10T12:00:00-07:00",
+   "format": "reel",
+   "video": "social/posts/reel-news-uap-disclosure-act-ndaa-2026-12-10.mp4",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "metricoolUuid": "-6068598094231289582"
   }
  ]
 }
