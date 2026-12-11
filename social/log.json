@@ -304,6 +304,30 @@
     "facebook"
    ],
    "metricoolUuid": "-6068598094231289582"
+  },
+  {
+   "type": "episode",
+   "id": "9",
+   "publishAt": "2026-12-14T09:00:00-07:00",
+   "format": "reel",
+   "video": "social/posts/reel-episode-09.mp4",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "metricoolUuid": "1661593141896954830"
+  },
+  {
+   "type": "case",
+   "id": "nimitz",
+   "publishAt": "2026-12-17T18:00:00-07:00",
+   "format": "reel",
+   "video": "social/posts/reel-case-nimitz.mp4",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "metricoolUuid": "8916166114320927263"
   }
  ]
 }
