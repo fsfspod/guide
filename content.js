@@ -2223,6 +2223,7 @@ window.FIELD_GUIDE = {
       art: "images/episodes/episode-09.jpg",
       number: 9, title: "Back on the Radar", tags: ["Navy"],
       releaseAt: "2026-12-14T08:00:00Z",
+      audio: "https://anchor.fm/s/118c07c40/podcast/play/131328890/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F439307759-44100-2-ea498f22a5d47.m4a", length: "14:14",
       summary: "A Navy pilot's 'Tic Tac,' a secret Pentagon program and the 2017 New York Times story that restarted the conversation.",
             cases: ["nimitz", "ohare-2006", "aatip", "stephenville", "gimbal-gofast", "nyt-2017"],
       links: [
