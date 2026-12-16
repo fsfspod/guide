@@ -338,7 +338,7 @@
         "https://www.yahoo.com/news/science/articles/ufo-files-report-mysterious-smoke-160921948.html",
         "https://nbc24.com/news/nation-world/silent-smoke-like-object-near-sensitive-national-security-site-among-new-ufo-files-department-of-war-unidentified-anomalous-phenomena-trump-administration-transprency-secretary-hegseth-witnesses-washington-dc-virginia-unresolved-cases"
       ],
-      "publishAt": "2026-12-16T08:00:00-07:00",
+      "publishAt": "2026-12-16T07:40:00-07:00",
       "format": "reel",
       "video": "social/posts/reel-news-pursue-release-09-2026-12-12.mp4",
       "networks": [
@@ -346,7 +346,8 @@
         "facebook"
       ],
       "metricoolUuid": "3773985316245291171",
-      "rescheduledFrom": "2026-12-12T12:00:00-07:00"
+      "rescheduledFrom": "2026-12-12T12:00:00-07:00",
+      "approvedBy": "Brendan (live, Dec 16)"
     }
   ]
 }
