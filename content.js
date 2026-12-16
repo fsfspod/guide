@@ -439,7 +439,7 @@ window.FIELD_GUIDE = {
       status: "explained",
       teaser: "Radar blips over the Capitol, jets scrambled and the biggest Pentagon press briefing since WWII.",
       story: "On two weekends in July 1952, air traffic radar at National Airport and Andrews Air Force Base tracked unknown targets over the capital. Some pilots saw lights where the radar showed returns. Jets were scrambled but found little. The headlines grew so big that the Air Force held a large press conference on July 29.",
-      documented: ["Radar logs, pilot statements and the press conference transcript survive."],
+      documented: ["Radar logs, pilot statements and the press conference transcript survive.", "58 files on the 1952 Washington sightings appear in PURSUE Release 09 (December 11, 2026)."],
       claimed: ["Craft buzzed the Capitol and the White House."],
       explanation: "At the press conference, General John Samford blamed temperature inversions that bend radar beams and create false returns. Some radar operators disagreed at the time.",
       sources: [
@@ -1622,13 +1622,13 @@ window.FIELD_GUIDE = {
     {
       id: "pursue-2026",
       title: "PURSUE: The 2026 File Releases",
-      date: "February – October 2026", year: 2026,
+      date: "February – December 2026", year: 2026,
       place: "Department of War, war.gov/UFO",
       coords: [38.87, -77.06],
       galleries: ["government", "uap"],
       status: "record",
-      teaser: "A presidential directive sends hundreds of UFO files into public view in seven releases so far.",
-      story: "In February 2026 President Trump directed agencies to identify and declassify UFO and UAP files. The Department of War launched PURSUE (the Presidential Unsealing and Reporting System for UAP Encounters) on May 8, 2026, with more than 150 files. Six more releases followed through October 23, 2026, drawing on the Pentagon, CIA, FBI, NASA, the Department of Energy, the State Department and others. Highlights include Apollo-era photos and transcripts, green orb reports near a military facility, an infrared video of objects near Iran, a copy of the 1952 Tremonton film, and an FBI report of a silent black triangle seen by federal agents near a secure site. The Department of War says more files will be released on a rolling basis.",
+      teaser: "A presidential directive sends hundreds of UFO files into public view in nine releases so far.",
+      story: "In February 2026 President Trump directed agencies to identify and declassify UFO and UAP files. The Department of War launched PURSUE (the Presidential Unsealing and Reporting System for UAP Encounters) on May 8, 2026, with more than 150 files. Eight more releases followed through December 11, 2026, drawing on the Pentagon, CIA, FBI, NASA, the Department of Energy, the State Department and others. Highlights include Apollo-era photos and transcripts, green orb reports near a military facility, an infrared video of objects near Iran, a copy of the 1952 Tremonton film, an FBI report of a silent black triangle seen by federal agents near a secure site, a 2009 contractor report that reportedly included a plan for a secure vault for \"exotic material,\" and, in the ninth release, 58 files on the 1952 Washington, D.C. sightings. The Department of War says more files will be released on a rolling basis.",
       documented: ["All releases are posted at war.gov/UFO with downloadable bundles."],
       claimed: ["Proof of non-human visitors."],
       explanation: "Officials said the files do not confirm extraterrestrial life and invited the public to draw its own conclusions. Skeptics noted much of the material was already public or showed ordinary effects. Many files are raw and unanalyzed, which makes them good practice for a friendly skeptic.",
@@ -1938,7 +1938,9 @@ window.FIELD_GUIDE = {
     { year: 2026, date: "July 10, 2026", title: "PURSUE Release 04", text: "40 files, nearly half of them video.", link: "pursue-2026" },
     { year: 2026, date: "August 7, 2026", title: "PURSUE Release 05", text: "41 files spanning 1950 to 2026, including FBI witness forms.", link: "pursue-2026" },
     { year: 2026, date: "September 18, 2026", title: "PURSUE Release 06", text: "Includes the 1952 Tremonton film the Robertson Panel reviewed.", link: "tremonton" },
-    { year: 2026, date: "October 23, 2026", title: "PURSUE Release 07", text: "Includes an FBI report of a silent black triangle seen by federal agents near a secure site, a declassified Skinwalker Ranch report, and NASA and Pentagon papers on handling suspected space-vehicle debris. The Department says more files will follow.", link: "pursue-2026" }
+    { year: 2026, date: "October 23, 2026", title: "PURSUE Release 07", text: "Includes an FBI report of a silent black triangle seen by federal agents near a secure site, a declassified Skinwalker Ranch report, and NASA and Pentagon papers on handling suspected space-vehicle debris. The Department says more files will follow.", link: "pursue-2026" },
+    { year: 2026, date: "November 20, 2026", title: "PURSUE Release 08", text: "43 files: 40 documents and three videos from the Middle East. Includes 1952 CIA documents, Project Blue Book records and a 1953 report involving Lockheed engineer Kelly Johnson.", link: "pursue-2026" },
+    { year: 2026, date: "December 11, 2026", title: "PURSUE Release 09", text: "81 files, 58 of them on the 1952 Washington, D.C. sightings, plus a 2026 AARO memo about a silent, smoke-like object two federal personnel reported near a sensitive national security site. AARO recommends further investigation.", link: "washington-1952" }
   ],
 
   /* ------------------------------------------------------------------
